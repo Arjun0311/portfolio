@@ -170,7 +170,7 @@ export default function App() {
                 </a>
 
                 <a
-                  href="/Arjun_Resume.pdf"
+                  href="/Arjun`s_Resume.pdf"
                   download
                   className="px-8 py-4 rounded-2xl border border-white/10 hover:bg-white/10 transition"
                 >
